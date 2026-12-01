@@ -1,6 +1,6 @@
 # One Piece Battle
 
-A small local two-player platform fighter with original, simple Luffy- and Zoro-inspired shapes. Luffy wears a straw hat and red vest; Zoro has green hair and a sword detail. The Going Merry and sea are also drawn from original shapes rather than copied game art.
+A local two-player platform fighter with more detailed, hand-drawn Luffy- and Zoro-inspired characters. They have human-like heads, torsos, arms, legs, feet, facial details, and recognizable costume colors: Luffy wears his straw hat, red vest, blue shorts, and sandals; Zoro has green hair, a white shirt, green waist wrap, dark pants, and sword details. The Going Merry, sea, and pirate-style parchment menu are also drawn from original shapes rather than copied game art.
 
 ## Big change: energy attacks and mega knockouts
 
@@ -10,7 +10,7 @@ If a heavy attack lands while its target is already above 75% damage, it immedia
 
 ## Play
 
-Open `index.html` in a modern browser and press **Start match**.
+Open `index.html` in a modern browser. On the pirate captain’s notice-board menu, press **Set sail** to start.
 
 - Luffy: **A / D** move, **W** jump, **F** quick attack, **G** heavy attack
 - Zoro: **← / →** move, **↑** jump, **Enter** quick attack, **Right Shift** heavy attack
