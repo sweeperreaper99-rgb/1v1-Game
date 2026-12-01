@@ -1,6 +1,6 @@
 # One Piece Battle
 
-A local two-player platform fighter with more detailed, hand-drawn Luffy- and Zoro-inspired characters. They have human-like heads, torsos, arms, legs, feet, facial details, and recognizable costume colors: Luffy wears his straw hat, red vest, blue shorts, and sandals; Zoro has green hair, a white shirt, green waist wrap, dark pants, and sword details. The Going Merry, sea, and pirate-style parchment menu are also drawn from original shapes rather than copied game art.
+A local two-player platform fighter with more detailed, hand-drawn Luffy- and Zoro-inspired characters. They have human-like heads, torsos, arms, legs, feet, facial details, and recognizable costume colors: Luffy wears his straw hat, red vest, blue shorts, and sandals; Zoro has green hair, a white shirt, green waist wrap, dark pants, and sword details. The Going Merry, sea, and pirate-style parchment menu are also drawn from original shapes rather than copied game art. The full page uses a deep ocean backdrop, side rigging ropes, flying seagulls, and wood-and-rope fighter status panels.
 
 ## Big change: energy attacks and mega knockouts
 
