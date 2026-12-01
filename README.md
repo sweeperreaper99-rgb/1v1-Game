@@ -14,7 +14,7 @@ Open `index.html` in a modern browser. On the pirate captain’s notice-board me
 
 - Luffy: **A / D** move, **W** jump, **F** quick attack, **G** heavy attack
 - Zoro: **← / →** move, **↑** jump, **Enter** quick attack, **Right Shift** heavy attack
-- Press **Space** after a match to restart, or click **Play again**
+- Press **Space** after a match to restart, or click **Sail again**
 
 ## Rules
 
@@ -28,11 +28,11 @@ Open `index.html` in a modern browser. On the pirate captain’s notice-board me
 
 ## Repeatable test cases
 
-1. **Normal start:** Press Start match. Expect Luffy, Zoro, the ship, the sea, and both energy bars to appear.
+1. **Normal start:** Press Set sail. Expect Luffy, Zoro, the ship, the sea, and both energy bars to appear.
 2. **Quick hit:** Move Luffy near Zoro, face him, and press F with 100 energy. Expect the energy bar to drop to 72 and a successful hit to add 9 damage.
 3. **Heavy hit:** Press G with 100 energy. Expect the energy bar to drop to 40. Land the hit; expect 16 damage and a larger launch. Zoro can use the same attack with Right Shift.
 4. **Threshold boundary:** Arrange for a target to have exactly 75 damage, then land a heavy hit. Expect no guaranteed mega knockout. Repeat with target damage above 75; expect one stock to be removed immediately and the target to respawn.
 5. **Invalid energy:** With fewer than 60 energy, press the heavy key. Expect no heavy attack and no energy spent. Stand on a platform to recover energy.
-6. **Match end and restart:** Lose all three stocks. Expect a winner screen; click Play again or press Space to restore both fighters to 3 stocks.
+6. **Match end and restart:** Lose all three stocks. Expect a winner screen; click Sail again or press Space to restore both fighters to 3 stocks.
 
 The 60-energy cost and heavy cooldown make the mega knockout a deliberate choice: players can spend energy to risk a powerful launch or land and recover first.
